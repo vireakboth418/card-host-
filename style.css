@@ -1,0 +1,59 @@
+body {
+  background-image: url(https://i.makeagif.com/media/1-23-2023/NLGRTn.gif);
+  font-family: Arial, sans-serif;
+  display: flex;
+  background-size: cover;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  width: 650px;
+  background-image: url(https://sciam.bynder.com/m/218ff7c1d9163367/original/mystery-mollusk.gif);
+   background-size: cover;
+  color: white;
+  border-radius: 16px;
+  padding: 25px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.avatar {
+  margin-right: 25px;
+}
+
+.avatar img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid rgba(255, 255, 255, 0.2);
+}
+
+.info h2 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.job {
+  opacity: 0.9;
+  margin-top: 5px;
+}
+
+.line {
+  width: 200px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.5);
+  margin: 10px 0 15px;
+}
+
+.info p {
+  margin: 8px 0;
+  font-size: 15px;
+}
+
+.info i {
+  width: 22px;
+}
